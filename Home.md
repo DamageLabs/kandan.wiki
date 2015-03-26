@@ -18,6 +18,7 @@ In February of 2013 control of the project was transfered to the current develop
 * [Don Thorp](https://github.com/donthorp)
 * [Spencer Cooley](https://github.com/SpencerCooley)
 * [Greg Kucharo](https://github.com/kucharo)
+* [Scott Goci](https://github.com/scouttyg)
 
 ### Get Involved
 Since Kandan is a fully open-source app, we would appreciate if you dive in and start adding features, fixing bugs (what bugs?), and cleaning up the code.
@@ -39,6 +40,6 @@ Make sure you check out these resources as well.
 
 * GitHub [Issues Tracker](https://github.com/kandanapp/kandan/issues)
 * Twitter [@kandanapp](https://twitter.com/kandanapp)
-* [Kandan Demo](http://kandan-demo.kandanapp.com/) (Yes we eat our own DogFood)
+* [Kandan Demo](http://demo.getkandan.com/)
 
-You can also email us at admin@kandanapp.com
+You can also email us at admin@getkandan.com
